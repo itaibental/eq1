@@ -1,0 +1,7 @@
+{
+  "name": "SonicSculpt AI Equalizer",
+  "description": "A professional-grade visual equalizer and audio effects processor featuring an AI-powered preset generator, interactive frequency graph, and real-time spectrum analysis.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
